@@ -1,0 +1,4 @@
+2026-12-07 10:40:32,860 [INFO] matplotlib.font_manager: generated new fontManager
+2026-12-07 10:40:36,121 [INFO] __main__: Starting FinTrack Pro
+2026-12-07 10:40:36,163 [INFO] app.database: Database created and seeded with demo data at C:\Users\divya\OneDrive\Desktop\FinTrackPro\FinTrackPro\data\fintrack.db
+2026-12-07 11:00:34,323 [INFO] __main__: Starting FinTrack Pro
